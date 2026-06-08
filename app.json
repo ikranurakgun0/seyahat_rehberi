@@ -3,6 +3,7 @@
     "name": "seyahat-rehberi",
     "slug": "seyahat-rehberi",
     "version": "1.0.0",
+    "main": "index.js",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "seyahatrehberi",
@@ -20,11 +21,12 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "static",
+      "bundler": "metro",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
+      "react-native-maps",
       [
         "expo-splash-screen",
         {
@@ -37,7 +39,6 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
       "reactCompiler": true
     }
   }
